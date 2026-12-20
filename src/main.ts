@@ -1,5 +1,5 @@
 import { Actor } from 'apify';
-import { DISCLAIMER, LEGAL_ATTRIBUTIONS, MacroActionInput, PPE_EVENTS, PpeEventName } from './constants.js';
+import { DISCLAIMER, LEGAL_ATTRIBUTIONS, MacroActionInput, PpeEventName } from './constants.js';
 import { createGatewayClient } from './gatewayClient.js';
 import { createStandbyHttpServer } from './standbyServer.js';
 
@@ -38,8 +38,7 @@ if (isStandby) {
   process.on('SIGTERM', () => void shutdown());
   process.on('SIGINT', () => void shutdown());
 } else {
-  await safeCharge(PPE_EVENTS.ACTOR_START, 1);
-
+  // apify-actor-start is a platform-managed synthetic event charged automatically by Apify on Standard Run start.
   const rawInput = (await Actor.getInput<MacroActionInput>()) ?? {};
   const input: MacroActionInput = {
     action: rawInput.action ?? 'get_index_series',
