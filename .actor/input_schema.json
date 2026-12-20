@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "title": "Alternative Macro & Economic Indices Input",
+  "description": "Query any of 15 leading alternative macroeconomic indicators, 4 analytical dimensions, regime synthesis, historical crisis cosine similarity, or batch matrices. Defaults to Cardboard Box Index (trailing 6 months).",
+  "type": "object",
+  "properties": {
+    "action": {
+      "title": "Action",
+      "type": "string",
+      "description": "Which analytical operation to execute.",
+      "editor": "select",
+      "enum": [
+        "get_index_series",
+        "list_catalog",
+        "get_category_series",
+        "get_regime_summary",
+        "get_crisis_similarity",
+        "get_batch_matrix"
+      ],
+      "enumTitles": [
+        "Single Index Time Series (get_index_series)",
+        "15-Index Catalog & Licensing Metadata (list_catalog)",
+        "Category Series (get_category_series)",
+        "4-Dimension Macro Regime Radar (get_regime_summary)",
+        "2001-2022 Crisis Cosine Similarity (get_crisis_similarity)",
+        "Multi-Index Batch Matrix (get_batch_matrix)"
+      ],
+      "default": "get_index_series"
+    },
+    "slug": {
+      "title": "Index Slug (for get_index_series)",
+      "type": "string",
+      "description": "Select one of the 15 alternative macroeconomic indicators.",
+      "editor": "select",
+      "enum": [
+        "cardboard",
+        "lipstick",
+        "underwear",
+        "rv-leisure",
+        "alcohol-scissors",
+        "heavy-truck",
+        "electricity-pulse",
+        "skyscraper",
+        "bigmac",
+        "copper-gold",
+        "gold-oil",
+        "breakfast-inflation",
+        "quits-confidence",
+        "vegas-credit",
+        "comfort-food"
+      ],
+      "enumTitles": [
+        "Cardboard Box Index (cardboard)",
+        "Lipstick Index (lipstick)",
+        "Men's Underwear Index (underwear)",
+        "RV & Leisure Durable Index (rv-leisure)",
+        "Champagne Index & US Alcohol Trading-Down (alcohol-scissors)",
+        "Heavy Truck & Freight Index (heavy-truck)",
+        "US Industrial Electricity & AI Grid Load (electricity-pulse)",
+        "Skyscraper & Commercial Construction Index (skyscraper)",
+        "Big Mac Index (bigmac)",
+        "Copper-to-Gold Ratio (copper-gold)",
+        "Gold-to-Oil Ratio & Stagflation Radar (gold-oil)",
+        "US Egg & Coffee Inflation (Breakfast Index) (breakfast-inflation)",
+        "JOLTS Quits vs. Layoffs Confidence Index (quits-confidence)",
+        "US Credit Card Delinquency & Revolving Debt (vegas-credit)",
+        "Global Cocoa Price & Chocolate Shrinkflation (comfort-food)"
+      ],
+      "default": "cardboard"
+    },
+    "category": {
+      "title": "Dimension / Category Filter",
+      "type": "string",
+      "description": "Optional dimension/category filter for list_catalog, get_category_series, get_regime_summary, or get_batch_matrix.",
+      "editor": "select",
+      "enum": [
+        "all",
+        "consumer",
+        "manufacturing",
+        "commodities",
+        "labor-credit"
+      ],
+      "enumTitles": [
+        "All Dimensions (all)",
+        "Dim 1: Micro Consumer Psychology (consumer)",
+        "Dim 2: Physical Manufacturing & Capex (manufacturing)",
+        "Dim 3: Cross-Border PPP & Macro Commodities (commodities)",
+        "Dim 4: Labor, Credit & Comfort Demand (labor-credit)"
+      ],
+      "default": "all"
+    },
+    "slugs": {
+      "title": "Slugs List (for get_batch_matrix)",
+      "type": "array",
+      "description": "Optional explicit list of index slugs for batch export (cannot combine with category filter).",
+      "editor": "stringList"
+    },
+    "limit": {
+      "title": "Observations Limit",
+      "type": "integer",
+      "description": "Number of observations per index (1-120 for get_index_series; 1-24 for category/batch).",
+      "default": 6,
+      "minimum": 1,
+      "maximum": 120
+    },
+    "month": {
+      "title": "Exact Calendar Month (YYYY-MM)",
+      "type": "string",
+      "description": "Optional strict exact calendar month match (returns empty if no reading exists; no silent carry-forward).",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "asOf": {
+      "title": "Point-in-Time Snapshot (YYYY-MM)",
+      "type": "string",
+      "description": "Optional point-in-time snapshot <= YYYY-MM to prevent look-ahead bias.",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "fromMonth": {
+      "title": "From Month (YYYY-MM)",
+      "type": "string",
+      "description": "Optional inclusive lower bound YYYY-MM (for time-series and batch actions).",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "toMonth": {
+      "title": "To Month (YYYY-MM)",
+      "type": "string",
+      "description": "Optional inclusive upper bound YYYY-MM (for time-series and batch actions).",
+      "editor": "textfield",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    }
+  },
+  "required": ["action"]
+}

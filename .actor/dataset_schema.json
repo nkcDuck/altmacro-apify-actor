@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Alternative Macro Overview",
+      "transformation": {
+        "fields": [
+          "action",
+          "slug",
+          "indexName",
+          "category",
+          "period",
+          "indexValue",
+          "zScore",
+          "signal",
+          "trend",
+          "regime"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "action": { "label": "Action", "format": "text" },
+          "slug": { "label": "Slug", "format": "text" },
+          "indexName": { "label": "Index Name", "format": "text" },
+          "category": { "label": "Category", "format": "text" },
+          "period": { "label": "Period", "format": "text" },
+          "indexValue": { "label": "Index (0-100)", "format": "number" },
+          "zScore": { "label": "Z-Score", "format": "number" },
+          "signal": { "label": "Signal", "format": "text" },
+          "trend": { "label": "Trend", "format": "text" },
+          "regime": { "label": "Regime / Episode", "format": "text" }
+        }
+      }
+    }
+  }
+}
