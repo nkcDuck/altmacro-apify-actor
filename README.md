@@ -1,6 +1,9 @@
 # Alternative Macro & Economic Indices (15 Leading Indicators + MCP)
 
-**Institutional-grade alternative macroeconomic indicators, 0–100 cyclical scores, Z-Scores, Big Mac PPP valuations, 4-dimension regime radar, and 2001–2022 historical crisis cosine similarity — engineered by [stalter](https://stalter.work/en/index/api).**
+**15 leading alternative macro indices (Big Mac, Lipstick, US Credit Card Delinquency, Cocoa, AI Grid Load & more) + Z-Scores, 4-dimension regime radar, and 2001–2022 crisis similarity — engineered by [Stalter](https://stalter.work/en/index).**
+
+- **Interactive English Macro Terminal**: [https://stalter.work/en/index](https://stalter.work/en/index)
+- **API Docs**: [https://stalter.work/en/index/api](https://stalter.work/en/index/api)
 
 Runs in **two modes** out of the box with zero external API keys required:
 1. **Standard Run (Dataset Export)**: Export clean CSV / Excel / JSON tables for spreadsheets, BI dashboards, n8n, or Make.
