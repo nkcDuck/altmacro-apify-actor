@@ -40,12 +40,12 @@ You are charged **only after** a request succeeds (`200 OK`). Standby health pro
 | Event | Trigger | Price (USD) |
 | :--- | :--- | :---: |
 | `apify-actor-start` | Charged once per Standard Run start | `$0.001` |
-| `catalog-query` | `list_catalog` / `list_macro_indicators` | `$0.001` |
-| `index-series-standard` | `get_index_series` / `get_indicator_series` (`limit` 1–36) | `$0.005` |
-| `index-series-deep` | `get_index_series` / `get_indicator_series` (`limit` 37–120) | `$0.015` |
-| `category-or-regime` | `get_category_series` or `get_regime_summary` | `$0.010` |
-| `crisis-similarity` | `get_crisis_similarity` / `analyze_crisis_similarity` | `$0.030` |
-| `batch-matrix-item` | `get_batch_matrix` (per indicator slug returned) | `$0.005` |
+| `catalog-query` | `list_catalog` / `list_macro_indicators` | `$0.0005` |
+| `index-series-standard` | `get_index_series` / `get_indicator_series` (`limit` 1–36) | `$0.003` |
+| `index-series-deep` | `get_index_series` / `get_indicator_series` (`limit` 37–120) | `$0.008` |
+| `category-or-regime` | `get_category_series` or `get_regime_summary` | `$0.005` |
+| `crisis-similarity` | `get_crisis_similarity` / `analyze_crisis_similarity` | `$0.010` |
+| `batch-matrix-item` | `get_batch_matrix` (per indicator slug returned) | `$0.0025` |
 
 > **Heavy volume or recurring backtests?** Consider our flat monthly plans on **[RapidAPI Hub](https://rapidapi.com/stalter-stalter-default/api/alternative-macro-economic-indices)**: Free Basic (`$0`), Pro (`$3.99/mo` · 3,000 req/mo), or Ultra (`$9.99/mo` · 20,000 req/mo).
 

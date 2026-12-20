@@ -7,31 +7,31 @@
   "catalog-query": {
     "eventTitle": "Catalog Query",
     "eventDescription": "Retrieves metadata, upstream series IDs, and licensing notices for up to 15 alternative macro indices.",
-    "eventPriceUsd": 0.001
+    "eventPriceUsd": 0.0005
   },
   "index-series-standard": {
     "eventTitle": "Index Series (up to 36 months)",
     "eventDescription": "Fetches standardized 0-100 scores, Z-Scores, signals, and derived ratios for 1 indicator (limit 1-36).",
-    "eventPriceUsd": 0.005
+    "eventPriceUsd": 0.003
   },
   "index-series-deep": {
     "eventTitle": "Index Series Deep History (37-120 months)",
     "eventDescription": "Fetches multi-year 10-year historical quantitative series for 1 indicator (limit 37-120).",
-    "eventPriceUsd": 0.015
+    "eventPriceUsd": 0.008
   },
   "category-or-regime": {
     "eventTitle": "Category Series or 4-Dim Regime Radar",
     "eventDescription": "Fetches an entire macroeconomic dimension or 4-dimension regime synthesis with Big Mac PPP summary.",
-    "eventPriceUsd": 0.01
+    "eventPriceUsd": 0.005
   },
   "crisis-similarity": {
     "eventTitle": "2001-2022 Crisis Cosine Similarity",
     "eventDescription": "Computes 14-dimension Z-Score cosine similarity against 2001, 2008, 2020, and 2022 crisis profiles.",
-    "eventPriceUsd": 0.03
+    "eventPriceUsd": 0.01
   },
   "batch-matrix-item": {
     "eventTitle": "Batch Matrix Index Item",
     "eventDescription": "Charged per indicator slug returned in a batch matrix export.",
-    "eventPriceUsd": 0.005
+    "eventPriceUsd": 0.0025
   }
 }
