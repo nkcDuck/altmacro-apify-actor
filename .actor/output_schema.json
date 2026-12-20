@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Alternative Macro & Economic Indices Output",
+  "description": "Structured macroeconomic time-series dataset rows (0-100 scores, Z-Scores, signals) and full JSON response payload with attributions.",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Macroeconomic Dataset (Overview)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "output": {
+      "type": "string",
+      "title": "Full JSON Output & Attributions",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}
